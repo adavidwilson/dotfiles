@@ -1,0 +1,1 @@
+/home/david/Documents/Repos/thesis/nvim/lua/thesis.lua
